@@ -10,6 +10,9 @@ app.use(express.json());
 // routes
 const productsRoutes = require('./routes/products');
 app.use('/products', productsRoutes);
+app.get('/', (req, res) => {
+    res.send('Bienvenue sur l’API Produits');
+});
 
 // serveur
 const PORT = 5000;
